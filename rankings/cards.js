@@ -4,7 +4,7 @@
    no-JS fallback (old checklist + sources), so crawlers and script failures still see every source. */
 (function () {
   var BASE = (document.currentScript && document.currentScript.src || 'https://nemtrepreneur.github.io/nemtrepreneur-feed/rankings/').replace(/[^\/]*$/, '');
-  var DATA = BASE + 'v2.json?v=20261006b';
+  var DATA = BASE + 'v2.json?v=20261229';
   var METH = '#methodology';
   var TABS = { transparency: 'Transparency', features: 'Features', track: 'Track record' };
 
